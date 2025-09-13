@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <title>Search</title>
+</head>
+<body>
+  <h2>Пошук користувача (вразливий)</h2>
+  <form method="get" action="/search">
+    <label>q: <input name="q" value="<%= q %>" /></label>
+    <button type="submit">Шукати</button>
+  </form>
+
+  <% if (sql) { %>
+    <p>SQL: <code><%= sql %></code></p>
+  <% } %>
+
+  <% if (error) { %>
+    <p style="color:red;">DB error: <%= error %></p>
+  <% } %>
+
+  <table border="1">
+    <tr><th>id</th><th>result</th></tr>
+    <% rows.forEach(r => { %>
+      <tr><td><%= r.id %></td><td><%= r.result %></td></tr>
+    <% }) %>
+  </table>
+
+  <p>Завдання: використайте <code>UNION</code> щоб дістати <code>flags.value</code>.</p>
+</body>
+</html>

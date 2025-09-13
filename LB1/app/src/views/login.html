@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <title>Login</title>
+</head>
+<body>
+  <h2>Логін (вразливий)</h2>
+  <form method="post" action="/login">
+    <div>
+      <label>Username: <input name="username" /></label>
+    </div>
+    <div>
+      <label>Password: <input name="password" type="password" /></label>
+    </div>
+    <button type="submit">Увійти</button>
+  </form>
+
+  <% if (message) { %>
+    <p><%= message %></p>
+  <% } %>
+
+  <p>Підказка: Спробуйте <code>' OR '1'='1</code> у полі пароля.</p>
+</body>
+</html>

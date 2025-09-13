@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <title>SQLi Lab</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: system-ui, -apple-system, Arial, sans-serif; margin: 20px; }
+    header { margin-bottom: 16px; }
+    code { background: #f6f6f6; padding: 2px 4px; border-radius: 3px; }
+    .msg { padding: 8px 12px; background: #eef; border-left: 4px solid #88f; margin: 12px 0; }
+    .err { padding: 8px 12px; background: #fee; border-left: 4px solid #f88; margin: 12px 0; }
+    input, button { padding: 8px; }
+    form { margin: 12px 0; }
+    table { border-collapse: collapse; margin-top: 12px; }
+    th, td { border: 1px solid #ddd; padding: 6px 10px; }
+    nav a { margin-right: 12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="/">Головна</a>
+      <a href="/login">Логін</a>
+      <a href="/search">Пошук</a>
+      <a href="/debug">Debug</a>
+    </nav>
+  </header>
+
+  <!-- content -->
+  <main>
+    <%~ it.content %>
+  </main>
+</body>
+</html>
